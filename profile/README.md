@@ -1,49 +1,76 @@
-# Sucatisse
+<div align="center">
 
-**Preserving automotive history, one bolt at a time.**
+<picture><source media="(prefers-color-scheme: dark)" srcset="wordmark-on-dark.svg"><img src="wordmark-on-light.svg" alt="Sucatisse" width="420"></picture>
 
-Sucatisse is a classic-car restoration club. We rebuild, document, and share the cars we love — and the tooling we wished existed while doing it.
+<em>Rust buckets appreciation club. Porto, since 2020.</em>
 
-🌐 [**sucatisse.com**](https://sucatisse.com) &nbsp;·&nbsp; 🛒 [Store](https://store.sucatisse.com) &nbsp;·&nbsp; 📖 [About](https://sucatisse.com/about)
+[sucatisse.com](https://sucatisse.com) · [manuals](https://manuals.sucatisse.com/) · [Instagram](https://www.instagram.com/sucatisse/) · [Ko-fi](https://ko-fi.com/S6I321VK39)
 
----
+</div>
 
-## Interactive workshop manuals
+We keep old cheap cars going that nobody else wanted, mostly on Saturdays and mostly in a small shed. Along the way we rebuilt the workshop manuals our cars came without, and made a few tools we needed for them. Free, no login.
 
-Restoration-grade workshop manuals, rebuilt as fast, searchable, mobile-friendly websites. Every manual lives under one hub, [**manuals.sucatisse.com**](https://manuals.sucatisse.com/), with its own silhouette and copy, driven by a shared rendering engine.
+## Workshop manuals
 
-| Model | Manual |
+Factory manuals rebuilt page by page, as websites you can search. All ten are still being worked on. Pick a car:
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/k11/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/k11-on-dark.png"><img src="cars/k11-on-light.png" alt="Nissan Micra K11 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/k11/"><b>Nissan Micra K11</b></a><br><sub>1992 to 2002 · CG10DE, CG13DE</sub><br><sub>the club car</sub></td>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/s13/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/s13-on-dark.png"><img src="cars/s13-on-light.png" alt="Nissan 200SX S13 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/s13/"><b>Nissan 200SX S13</b></a><br><sub>1988 to 1994 · CA18DET</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/n14/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/n14-on-dark.png"><img src="cars/n14-on-light.png" alt="Nissan 100NX N14 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/n14/"><b>Nissan 100NX N14</b></a><br><sub>1990 to 1994 · GA16DE, SR20DE</sub></td>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/s14/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/s14-on-dark.png"><img src="cars/s14-on-light.png" alt="Nissan 200SX S14 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/s14/"><b>Nissan 200SX S14</b></a><br><sub>1994 to 1999 · SR20DET</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/mx5-na/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/mx5-na-on-dark.png"><img src="cars/mx5-na-on-light.png" alt="Mazda MX-5 NA silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/mx5-na/"><b>Mazda MX-5 NA</b></a><br><sub>1989 to 1997 · B6</sub></td>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/mx3/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/mx3-on-dark.png"><img src="cars/mx3-on-light.png" alt="Mazda MX-3 EC silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/mx3/"><b>Mazda MX-3 EC</b></a><br><sub>1991 to 1998 · B6-ZE, K8-ZE</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/mx5-nb/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/mx5-nb-on-dark.png"><img src="cars/mx5-nb-on-light.png" alt="Mazda MX-5 NB1 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/mx5-nb/"><b>Mazda MX-5 NB1</b></a><br><sub>1999 to 2001 · BP-4W</sub></td>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/e36/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/e36-on-dark.png"><img src="cars/e36-on-light.png" alt="BMW 3 Series E36 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/e36/"><b>BMW 3 Series E36</b></a><br><sub>1992 to 1998 · M42, M44, M50, M52, S50, S52</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/crx/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/crx-on-dark.png"><img src="cars/crx-on-light.png" alt="Honda CRX EF/ED silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/crx/"><b>Honda CRX EF/ED</b></a><br><sub>1988 to 1991 · D16A6, D16A7, D16A8, D16A9</sub></td>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/wrx-gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/wrx-gd-on-dark.png"><img src="cars/wrx-gd-on-light.png" alt="Subaru Impreza WRX GD silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/wrx-gd/"><b>Subaru Impreza WRX GD</b></a><br><sub>2001 to 2007 · EJ205, EJ207</sub></td>
+</tr>
+</table>
+
+Want one for your car? Ask us on [sucatisse.com](https://sucatisse.com).
+
+## Tools
+
+We made these for our own cars. Each one has its own site.
+
+| | |
 | --- | --- |
-| BMW 3 Series (E36) — M42 / M44 / M50 / M52 / S50 / S52 | [manuals.sucatisse.com/e36](https://manuals.sucatisse.com/e36/) |
-| Honda CRX (EF/ED) — D16A6 / D16A7 / D16A8 / D16A9 | [manuals.sucatisse.com/crx](https://manuals.sucatisse.com/crx/) |
-| Mazda MX-3 (EC) — B6-ZE / K8-ZE | [manuals.sucatisse.com/mx3](https://manuals.sucatisse.com/mx3/) |
-| Mazda MX-5 (NA) — B6 / BP | [manuals.sucatisse.com/mx5-na](https://manuals.sucatisse.com/mx5-na/) |
-| Mazda MX-5 (NB1) — BP-4W | [manuals.sucatisse.com/mx5-nb](https://manuals.sucatisse.com/mx5-nb/) |
-| Nissan 100NX (N14) — GA16DE / SR20DE | [manuals.sucatisse.com/n14](https://manuals.sucatisse.com/n14/) |
-| Nissan 200SX (S13) — CA18DET | [manuals.sucatisse.com/s13](https://manuals.sucatisse.com/s13/) |
-| Nissan 200SX (S14) — SR20DET | [manuals.sucatisse.com/s14](https://manuals.sucatisse.com/s14/) |
-| Nissan Micra (K11) — CG10DE / CG13DE | [manuals.sucatisse.com/k11](https://manuals.sucatisse.com/k11/) |
-| Subaru Impreza WRX (GD) — EJ205 / EJ207 | [manuals.sucatisse.com/wrx-gd](https://manuals.sucatisse.com/wrx-gd/) |
+| [**Fitment Bay**](https://fit.sucatisse.com) | See if a new wheel pokes, rubs or sits right. |
+| [**Spring Bay**](https://springs.sucatisse.com) | Weigh the corners and pick how it should ride to get the right springs. |
+| [**Keychain Generator**](https://keychains.sucatisse.com) | Design a keychain in the browser and download the STL for your printer. |
+| [**Pilot Tag Generator**](https://pilot-tag.sucatisse.com) | Name tags with a flag for racing drivers, exported ready to print. |
 
-More models in the garage. ⚙️
+## Found a mistake?
 
-## Open-source tools
+If a manual page is wrong or missing, write to us through [sucatisse.com](https://sucatisse.com) or at hello@sucatisse.com.
 
-We build small, focused tools to make restoration work less painful — and publish them so other enthusiasts and clubs can use them too.
+<details>
+<summary><b>🇵🇹 Em português</b></summary>
 
-| Tool | What it does | Live |
-| --- | --- | --- |
-| **Interactive Manual** | The rendering engine behind every manual: search, deep-linking, figure galleries, all static and fast. | [manuals.sucatisse.com](https://manuals.sucatisse.com/) |
-| **Human Touch** | Browser app for annotating workshop-manual PDFs — page labels, image regions — into a clean structured sidecar. | [ht-pdf.sucatisse.com](https://ht-pdf.sucatisse.com) |
-| **Pilot Tag Generator** | Design and export print-ready name tags (flag + name) for racing pilots. Fully client-side. | [pilot-tag.sucatisse.com](https://pilot-tag.sucatisse.com) |
-| **Keychain Generator** | Design and export custom club keychains, ready for production. | [keychains.sucatisse.com](https://keychains.sucatisse.com) |
-| **Fitment Calculator** | Wheel and tire fitment: compare a current and a proposed setup for poke, tuck, clearance, speedo error and brake fit. | [fit.sucatisse.com](https://fit.sucatisse.com) |
-| **Spring Rate Calculator** | Spring rates from corner weights and ride frequency, plus a decoder for unlabeled springs. | [springs.sucatisse.com](https://springs.sucatisse.com) |
+<br>
 
-## Stack
+Rust buckets appreciation club. Porto, desde 2020.
 
-Static-first, framework-light, deployed on Cloudflare: each manual (and the hub in front of them) runs as a Cloudflare Worker with static assets. TypeScript, Vite, Next.js, Tailwind CSS v4. No tracking, no fluff.
+Mantemos a andar carros velhos e baratos que mais ninguém queria, quase sempre ao sábado e quase sempre num barracão pequeno. Pelo caminho refizemos os manuais de oficina que não vieram com os carros, e fizemos umas ferramentas de que precisávamos. De borla, sem login.
 
-## Get involved
+Os manuais de fábrica, refeitos página a página, estão em [manuals.sucatisse.com](https://manuals.sucatisse.com/). São dez carros (a lista está acima) e todos ainda estão em obras.
 
-Spotted a typo in a manual? Restoring something we should cover next? Open an issue on the relevant repo, or say hi via [sucatisse.com](https://sucatisse.com).
+As ferramentas: o [Fitment Bay](https://fit.sucatisse.com) diz-te se a jante nova sai fora, roça ou assenta bem, e o [Spring Bay](https://springs.sucatisse.com) dá-te a mola certa a partir do peso de cada canto e de como queres que o carro ande. Há também um [gerador de porta-chaves](https://keychains.sucatisse.com) e um [gerador de etiquetas de piloto](https://pilot-tag.sucatisse.com).
+
+Encontraste um erro num manual? Escreve-nos em [sucatisse.com](https://sucatisse.com) ou para hello@sucatisse.com.
+
+</details>
+
+<br>
+
+<p align="center"><sub>Replies can be slow: we're often under a car.</sub></p>
