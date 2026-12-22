@@ -12,7 +12,7 @@ We keep old cheap cars going that nobody else wanted, mostly on Saturdays and mo
 
 ## Workshop manuals
 
-Factory manuals rebuilt page by page, as websites you can search. All ten are still being worked on. Pick a car:
+Factory manuals rebuilt page by page, as websites you can search. All eleven are still being worked on. Pick a car:
 
 <table>
 <tr>
@@ -32,8 +32,11 @@ Factory manuals rebuilt page by page, as websites you can search. All ten are st
 <td align="center" width="50%"><a href="https://manuals.sucatisse.com/e36/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/e36-on-dark.png"><img src="cars/e36-on-light.png" alt="BMW 3 Series E36 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/e36/"><b>BMW 3 Series E36</b></a><br><sub>1992 to 1998 · M42, M44, M50, M52, S50, S52</sub></td>
 </tr>
 <tr>
+<td align="center" width="50%"><a href="https://manuals.sucatisse.com/e46/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/e46-on-dark.png"><img src="cars/e46-on-light.png" alt="BMW 3 Series E46 silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/e46/"><b>BMW 3 Series E46</b></a><br><sub>1999 to 2001 · M52TU, M54</sub></td>
 <td align="center" width="50%"><a href="https://manuals.sucatisse.com/crx/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/crx-on-dark.png"><img src="cars/crx-on-light.png" alt="Honda CRX EF/ED silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/crx/"><b>Honda CRX EF/ED</b></a><br><sub>1988 to 1991 · D16A6, D16A7, D16A8, D16A9</sub></td>
-<td align="center" width="50%"><a href="https://manuals.sucatisse.com/wrx-gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/wrx-gd-on-dark.png"><img src="cars/wrx-gd-on-light.png" alt="Subaru Impreza WRX GD silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/wrx-gd/"><b>Subaru Impreza WRX GD</b></a><br><sub>2001 to 2007 · EJ205, EJ207</sub></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="https://manuals.sucatisse.com/wrx-gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="cars/wrx-gd-on-dark.png"><img src="cars/wrx-gd-on-light.png" alt="Subaru Impreza WRX GD silhouette" width="220"></picture></a><br><a href="https://manuals.sucatisse.com/wrx-gd/"><b>Subaru Impreza WRX GD</b></a><br><sub>2001 to 2007 · EJ205, EJ207</sub></td>
 </tr>
 </table>
 
@@ -63,7 +66,7 @@ Rust buckets appreciation club. Porto, desde 2020.
 
 Mantemos a andar carros velhos e baratos que mais ninguém queria, quase sempre ao sábado e quase sempre num barracão pequeno. Pelo caminho refizemos os manuais de oficina que não vieram com os carros, e fizemos umas ferramentas de que precisávamos. De borla, sem login.
 
-Os manuais de fábrica, refeitos página a página, estão em [manuals.sucatisse.com](https://manuals.sucatisse.com/). São dez carros (a lista está acima) e todos ainda estão em obras.
+Os manuais de fábrica, refeitos página a página, estão em [manuals.sucatisse.com](https://manuals.sucatisse.com/). São onze carros (a lista está acima) e todos ainda estão em obras.
 
 As ferramentas: o [Fitment Bay](https://fit.sucatisse.com) diz-te se a jante nova sai fora, roça ou assenta bem, e o [Spring Bay](https://springs.sucatisse.com) dá-te a mola certa a partir do peso de cada canto e de como queres que o carro ande. Há também um [gerador de porta-chaves](https://keychains.sucatisse.com) e um [gerador de etiquetas de piloto](https://pilot-tag.sucatisse.com).
 
